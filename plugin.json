@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "proofrelay",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Agree on a numbered specification first, then build it step by step with a passing test for every requirement.",
   "author": { "name": "YAAM", "url": "https://github.com/yaam-ai" },
   "homepage": "https://github.com/yaam-ai/proofrelay",
@@ -19,6 +19,7 @@
         "capabilities": ["Interactive", "Read", "Write"],
         "websiteURL": "https://github.com/yaam-ai/proofrelay",
         "supportURL": "https://github.com/yaam-ai/proofrelay/issues",
+        "privacyPolicyURL": "https://github.com/yaam-ai/proofrelay/blob/main/PRIVACY.md",
         "defaultPrompt": [
           "Write a spec for CSV export in this project",
           "Build step 1 of docs/PLAN.md",

@@ -1,12 +1,13 @@
 {
   "name": "proofrelay",
   "displayName": "Proofrelay",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Agree on a numbered specification first, then build it step by step with a passing test for every requirement.",
   "author": { "name": "YAAM", "url": "https://github.com/yaam-ai" },
   "homepage": "https://github.com/yaam-ai/proofrelay",
   "repository": "https://github.com/yaam-ai/proofrelay",
   "supportUrl": "https://github.com/yaam-ai/proofrelay/issues",
+  "privacyPolicyUrl": "https://github.com/yaam-ai/proofrelay/blob/main/PRIVACY.md",
   "license": "MIT",
   "icon": "./assets/icon.png",
   "keywords": ["specification", "planning", "acceptance-criteria", "testing"]

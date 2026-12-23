@@ -37,7 +37,7 @@ In Codex, ask for the same in plain words, for example "use the Proofrelay spec 
 
 ## Your files and your data
 
-The plugin is only text instructions: no server, no hooks, and it collects no data. Your assistant writes the two documents, code and tests in your project, and runs your project's own commands under your usual permission settings. What it sends to Anthropic or OpenAI is covered by your own agreement with them.
+The plugin is only text instructions: no server, no hooks, and it collects no data. Your assistant writes the two documents, code and tests in your project, and runs your project's own commands under your usual permission settings. What it sends to Anthropic or OpenAI is covered by your own agreement with them. See the [privacy policy](PRIVACY.md).
 
 ## Help
 
