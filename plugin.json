@@ -1,0 +1,32 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "proofrelay",
+  "version": "0.1.0",
+  "description": "Agree on a numbered specification first, then build it step by step with a passing test for every requirement.",
+  "author": { "name": "YAAM", "url": "https://github.com/yaam-ai" },
+  "homepage": "https://github.com/yaam-ai/proofrelay",
+  "repository": "https://github.com/yaam-ai/proofrelay",
+  "license": "MIT",
+  "keywords": ["specification", "planning", "acceptance-criteria", "testing"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Proofrelay",
+        "shortDescription": "Spec first, then tested steps",
+        "longDescription": "Proofrelay interviews you about what you want, writes a specification with numbered requirements and a plan, and builds the plan one step at a time. A requirement counts as done when a test that names it has passed.",
+        "developerName": "YAAM",
+        "category": "Developer Tools",
+        "capabilities": ["Interactive", "Read", "Write"],
+        "websiteURL": "https://github.com/yaam-ai/proofrelay",
+        "supportURL": "https://github.com/yaam-ai/proofrelay/issues",
+        "defaultPrompt": [
+          "Write a spec for CSV export in this project",
+          "Build step 1 of docs/PLAN.md",
+          "Which requirements in docs/SPEC.md have no test?"
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

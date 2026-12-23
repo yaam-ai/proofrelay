@@ -1,0 +1,12 @@
+{
+  "name": "yaam",
+  "description": "Plugins by YAAM",
+  "owner": { "name": "YAAM" },
+  "plugins": [
+    {
+      "name": "proofrelay",
+      "source": "./",
+      "description": "Agree on a numbered specification first, then build it step by step with a passing test for every requirement."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "yaam",
+  "interface": { "displayName": "YAAM" },
+  "plugins": [
+    {
+      "name": "proofrelay",
+      "source": { "source": "local", "path": "./" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Developer Tools"
+    }
+  ]
+}
